@@ -7,27 +7,27 @@
 ## 一、中文开源教程 / 仓库（强烈推荐）
 
 - ai-agents-from-zero（2026 最系统速成指南，中文/实战）
-  - https://github.com/didilili/ai-agents-from-zero
+  - 仓库地址：[didilili/ai-agents-from-zero](https://github.com/didilili/ai-agents-from-zero)
   - 特点：完整学习路径 + 实战项目 + 面试题库，覆盖 LangChain / LangGraph / MCP / RAG 等
 
 - hello-agents（DataWhale，中文交互式教科书）
-  - https://github.com/datawhalechina/hello-agents
+  - 仓库地址：[datawhalechina/hello-agents](https://github.com/datawhalechina/hello-agents)
   - 特点：从零手搓 Agent 框架，适合理解原理与工程实践
 
 - awesome-agentic-ai-zh（中文学习地图）
-  - https://github.com/WenyuChiou/awesome-agentic-ai-zh
+  - 仓库地址：[WenyuChiou/awesome-agentic-ai-zh](https://github.com/WenyuChiou/awesome-agentic-ai-zh)
   - 特点：三语（繁中/简中/English），包含阶段化路线与大量项目
 
 - agent-craft（系统化 LangChain/RAG/LangGraph 全栈实战）
-  - https://github.com/Annyfee/agent-craft
+  - 仓库地址：[Annyfee/agent-craft](https://github.com/Annyfee/agent-craft)
   - 特点：万字博客 + 开源示例，适合跟着实战
 
 - yu-ai-agent（鱼皮/企业级智能体示例，含 Java）
-  - https://github.com/liyupi/yu-ai-agent
+  - 仓库地址：[liyupi/yu-ai-agent](https://github.com/liyupi/yu-ai-agent)
   - 特点：Java/Spring 结合的企业级项目，适合 Java 开发者参考
 
 - learn-hermes-agent（27 章手把手教程）
-  - https://github.com/longyunfeigu/learn-hermes-agent
+  - 仓库地址：[longyunfeigu/learn-hermes-agent](https://github.com/longyunfeigu/learn-hermes-agent)
   - 特点：章节分明，逐步实现 Agent 循环、工具、记忆等模块
 
 ---
@@ -35,45 +35,45 @@
 ## 二、中文长文 / 学习路线（博客与社区）
 
 - 腾讯云开发者社区：Agent 开发学习指南 / 全景避坑（实用长文）
-  - https://cloud.tencent.com/developer/article/2662031
+  - 阅读链接：[腾讯云开发者 - Agent 学习指南](https://cloud.tencent.com/developer/article/2662031)
 
 - CSDN 教程与总结（搜索“Agent 开发 2026”）
-  - 示例汇总文： https://blog.csdn.net/bugyinyin/article/details/155774784
+  - 示例汇总文：[CSDN - ai agents 教程](https://blog.csdn.net/bugyinyin/article/details/155774784)
 
 - 牛客 / 掘金 学习路线帖（社区经验、项目建议）
-  - https://www.nowcoder.com/discuss/864821937527128064
+  - 阅读链接：[牛客讨论 - Agent 学习路线](https://www.nowcoder.com/discuss/864821937527128064)
 
 ---
 
 ## 三、中文视频教程（边看边做最有效）
 
 - B 站：2026 年 agent 零基础全套教程（实战视频）
-  - https://www.bilibili.com/video/BV14acSzBEE2/
+  - 视频链接：[Bilibili 教程](https://www.bilibili.com/video/BV14acSzBEE2/)
 
 - CodeFather（程序员鱼皮）课程（LangChain4j / LangGraph / Java 实战，付费）
-  - https://www.codefather.cn/
+  - 课程平台：[CodeFather](https://www.codefather.cn/)
 
 ---
 
 ## 四、国内模型与平台（便于低延迟与合规部署）
 
 - 阿里百炼（阿里云模型平台）
-  - https://bailian.console.aliyun.com/
+  - 控制台链接：[阿里百炼控制台](https://bailian.console.aliyun.com/)
   - 优点：国内低延迟、企业对接、支持微调
 
 - 本地部署方案（部分中文教程）：Ollama、LLM 本地化部署
-  - Ollama 官方： https://ollama.ai/ （可搜索中文部署教程）
+  - Ollama 官方：[Ollama](https://ollama.ai/)（可搜索中文部署教程）
 
 ---
 
 ## 五、向量数据库 & 工具（中文文档 / 入门教程）
 
 - PGVector（PostgreSQL 插件）
-  - https://github.com/pgvector/pgvector
+  - 仓库/文档：[pgvector/pgvector](https://github.com/pgvector/pgvector)
   - 中文教程：搜索 “PGVector 教程” 可找到大量入门文章
 
 - Weaviate / Milvus
-  - https://weaviate.io/  、 https://milvus.io/
+  - 官方网站：[Weaviate](https://weaviate.io/)  、 [Milvus](https://milvus.io/)
   - 两者都有中文社区教程与部署指南
 
 - Chroma / Pinecone
